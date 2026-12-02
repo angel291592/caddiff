@@ -22,6 +22,13 @@ commit-derived bullets. Consequences:
     carries no date yet — add one when `v0.1.0` is actually tagged.
 -->
 
+## [0.4.8](https://github.com/angel291592/caddiff/compare/v0.4.7...v0.4.8) (2026-12-02)
+
+
+### Documentation
+
+* **release:** bump the pinned image/action tags to v0.4.7 ([6a04141](https://github.com/angel291592/caddiff/commit/6a04141f3d8e0b86227820f99cf0147e2cc1197b))
+
 ## [0.4.7](https://github.com/angel291592/caddiff/compare/v0.4.6...v0.4.7) (2026-11-24)
 
 
